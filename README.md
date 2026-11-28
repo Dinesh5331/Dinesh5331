@@ -7,15 +7,6 @@
 
 I'm a Computer Science and Engineering undergraduate at SRM University (graduating May 2027). I build machine learning systems end to end: data pipelines, models, retrieval, APIs and deployment.
 
-## Experience
-
-**ML Intern · HCLTech** (remote)
-- Built a MySQL pipeline storing videos, extracted frames and YOLO detection results for traffic analytics.
-- Developed a KNN congestion classifier and integrated it into the analytics workflow.
-
-**Data Analyst Intern · The Andhra Pradesh State Co-operative Bank** (on-site)
-- Built a reconciliation tool matching transactions across CBS, SFMS and settlement records, reducing manual effort by 90%.
-- Developed a GUI application that parses and validates banking files and loads them into SQL Server using bulk inserts and stored procedures.
 
 ## Featured projects
 
