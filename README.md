@@ -25,21 +25,5 @@ I'm a Computer Science and Engineering undergraduate at SRM University (graduati
 - [**LinguaSign**](https://github.com/Dinesh5331/LinguaSign): real-time sign recognition from hand landmarks using a graph neural network
 - [**QueueCTL**](https://github.com/Dinesh5331/QueueCTL): CLI job queue with persistence, retries, exponential backoff and a dead letter queue
 
-## Technical skills
-
-| Area | Tools |
-|---|---|
-| **Languages** | Python, SQL, C, C++, TypeScript |
-| **ML and data** | scikit-learn, XGBoost, TensorFlow, PyTorch, Pandas, NumPy, OpenCV |
-| **LLM and retrieval** | LangChain, Hugging Face, FAISS, pgvector, OpenCLIP |
-| **Backend and web** | FastAPI, Next.js, React |
-| **Databases** | PostgreSQL, MySQL, SQL Server |
-| **DevOps** | Git, Docker, GitHub Actions, Render |
-
-## Achievements
-
-**2nd Runner-Up, Datathon 2026** at Coimbatore Institute of Technology, for an AI-powered real estate platform using deep learning and semantic search.
-
----
 
 <sub>Open to conversations about machine learning, AI engineering and data roles. Reach me on <a href="https://www.linkedin.com/in/dinesh-karthik-ch/">LinkedIn</a>.</sub>
