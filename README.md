@@ -2,8 +2,8 @@
 
 **Machine Learning · Retrieval-Augmented Generation · Data Engineering**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-dinesh-karthik--ch-0A66C2?style=flat-square)](https://www.linkedin.com/in/dinesh-karthik-ch/)
-[![Email](https://img.shields.io/badge/Email-dinesh-karthik-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:dineshchandanam5331@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-dinesh--karthik--ch-0A66C2?style=flat-square)](https://www.linkedin.com/in/dinesh-karthik-ch/)
+[![Email](https://img.shields.io/badge/Email-dinesh--karthik-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:dineshchandanam5331@gmail.com)
 
 I'm a Computer Science and Engineering undergraduate at SRM University (graduating May 2027). I build machine learning systems end to end: data pipelines, models, retrieval, APIs and deployment.
 
