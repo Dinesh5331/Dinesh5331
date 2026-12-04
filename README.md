@@ -132,19 +132,6 @@ Multi-turn conversational agent that recommends assessments grounded in the SHL 
 
 ---
 
-## 📊 GitHub stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Dinesh5331&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dinesh5331&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Dinesh5331&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak" />
-
-</div>
-
----
-
 <div align="center">
 
 <sub>Open to conversations about machine learning, AI engineering and data roles. Reach me on <a href="https://www.linkedin.com/in/dinesh-karthik-ch/">LinkedIn</a>.</sub>
